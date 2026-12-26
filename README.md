@@ -1,44 +1,47 @@
-# Hi, ich bin Jonas
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Jonas480185/Jonas480185/main/assets/profil-mobil.svg">
+  <img src="https://raw.githubusercontent.com/Jonas480185/Jonas480185/main/assets/profil.svg" width="100%" alt="Jonas Lunkwitz · Wirtschaftsinformatik an der Universität Münster">
+</picture>
 
-Ich studiere **Wirtschaftsinformatik an der Universität Münster** und interessiere mich besonders für praktische Anwendungen von **KI, Automatisierung und Softwareentwicklung**.
+Ich entwickle Webanwendungen mit KI-Agenten und leite bei [Münster.AI](https://muensterai.com/) ein **fünfköpfiges Projektteam**. Für eine gemeinnützige Organisation in Münster bauen wir eine neue Website und vereinfachen den Weg zur Online-Spende.
 
-Neben dem Studium entwickle ich eigene Anwendungen. Dabei gehe ich häufig von Problemen oder Abläufen aus, die ich selbst verbessern möchte. Besonders spannend finde ich die Frage, wie KI-Agenten mit bestehenden Anwendungen und Daten arbeiten und dadurch reale Prozesse unterstützen können.
+Die Website von Münster.AI habe ich entwickelt und später [Münster.AI Science](https://muensterai.com/science) angebunden. Dort können Forschende der Universität Münster eigene Projekte für studentische Teams einreichen.
 
-## Wie ich arbeite
+[LinkedIn](https://www.linkedin.com/in/jonas-lunkwitz/) · [Menta](https://github.com/Jonas480185/menta) · [Semester Cockpit](https://github.com/Jonas480185/semester-cockpit) · [Arbeitsweise](#wie-ich-mit-ki-arbeite)
 
-Für meine Projekte nutze ich unter anderem **Claude Code** und **Codex** als Entwicklungswerkzeuge. Ich konzipiere Funktionen und Abläufe, treffe technische Entscheidungen gemeinsam mit Coding Agents, überprüfe die Implementierung und teste die Anwendungen im praktischen Einsatz.
+## [Menta](https://github.com/Jonas480185/menta) · Ernährungstagebuch
 
-Parallel dazu vertiefe ich im Studium meine Grundlagen in Programmierung, Datenbanken, Software Engineering und betriebswirtschaftlichen Prozessen.
+Aus „200 g Lachs, 150 g Reis und Brokkoli“ macht Menta drei Einträge. Ein Parser erkennt Mengen und Einheiten. Die PostgreSQL-Suche findet passende Einträge unter **17.986 Lebensmitteln** und die App markiert geschätzte Portionen. Die Eingabe funktioniert [ohne Sprachmodell](https://github.com/Jonas480185/menta/blob/main/docs/entscheidungen/0005-texteingabe-ohne-llm.md).
 
-## Projekte
+<a href="https://github.com/Jonas480185/menta">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jonas480185/menta/main/docs/media/hero-dark.webp">
+    <img width="100%" src="https://raw.githubusercontent.com/Jonas480185/menta/main/docs/media/hero-light.webp" alt="Menta auf dem Smartphone mit der erkannten Mahlzeit, dem Tagesbudget und dem Tagebuch vom Vortag">
+  </picture>
+</a>
 
-### [Semester Cockpit](https://github.com/Jonas480185/semester-cockpit)
+**Was passiert, wenn sich ein Rezept ändert?** Menta speichert die Nährwerte jeder Portion direkt im Tagebucheintrag. Wenn ich heute das Rezept ändere oder lösche, bleiben die Werte von gestern erhalten.
 
-Eine Web-App zur Organisation meines Studiums. Module, Klausuren, Lernblöcke und Lernfortschritt lassen sich zentral verwalten.
+[Architektur](https://github.com/Jonas480185/menta/tree/main/docs/entscheidungen) · [Datenintegrität](https://github.com/Jonas480185/menta/blob/main/src/server/services/logging/entry-integrity.test.ts) · [1.704 Tests und 5 E2E-Tests bestanden](https://github.com/Jonas480185/menta/actions/runs/51877642588)
 
-In meiner privaten Instanz können KI-Assistenten über **MCP** auf freigegebenen Lernkontext zugreifen und nach Lernsitzungen Rückmeldungen speichern. Dadurch bleibt der Lernstand auch über verschiedene Sitzungen und Fachchats hinweg verfügbar.
+## [Semester Cockpit](https://github.com/Jonas480185/semester-cockpit) · Lernplanung mit KI-Agenten
 
-**Tech:** Next.js · TypeScript · PostgreSQL · Tailwind CSS · MCP
+Im Cockpit plane ich meine Klausuren und Lernblöcke. Über das **Model Context Protocol (MCP)** können KI-Agenten in meiner privaten Instanz das passende Übungsblatt öffnen und festhalten, wo ich Hilfe brauchte. Ein neuer Chat kann an derselben Aufgabe weiterarbeiten.
 
-[Repository ansehen](https://github.com/Jonas480185/semester-cockpit)
+[![Semester Cockpit mit den heutigen Lernblöcken und dem Zeitbudget für die Woche](https://raw.githubusercontent.com/Jonas480185/semester-cockpit/main/docs/media/hero.png)](https://github.com/Jonas480185/semester-cockpit)
 
-### [Menta](https://github.com/Jonas480185/menta)
+**Wann beherrsche ich ein Thema?** Ein erledigter Lernblock zählt als Übung. Das Cockpit bestätigt ein Thema erst, wenn ich mich selbst als sicher einschätze und im letzten Test ohne Hilfe mindestens 80 % erreicht habe.
 
-Ein Ernährungstagebuch zum Erfassen von Mahlzeiten, Kalorien, Nährstoffen, Gewicht und Aktivität. Die Anwendung bietet unter anderem Lebensmittelsuche, Rezepte, Barcode-Suche und Auswertungen über längere Zeiträume.
+[Demo lokal starten](https://github.com/Jonas480185/semester-cockpit#lokal-starten) · [Datenmodell und MCP-Werkzeuge](https://github.com/Jonas480185/semester-cockpit/blob/main/docs/heute-und-fachchats.md)
 
-**Tech:** Next.js · TypeScript · PostgreSQL · Drizzle ORM · Tailwind CSS
+## Wie ich mit KI arbeite
 
-[Repository ansehen](https://github.com/Jonas480185/menta)
+Ich lege fest, was die Anwendung können soll und woran ich das Ergebnis messe. **Claude Code und Codex** schreiben einen Großteil des Codes. Häufig lasse ich einen Agenten die Arbeit des anderen unabhängig prüfen.
 
-## Interessen
+Bei einem Website-Prototyp liefen alle Standardtests durch. Erst als Codex im Browser die Textabstände vergrößerte, fiel auf, dass bei 1.024 Pixeln Fensterbreite fast der gesamte Spendenbutton aus dem Bild rutschte.
 
-Aktuell beschäftige ich mich besonders mit:
+Die Navigation wechselt jetzt früher ins kompakte Menü. Ein neuer Test prüft Schriftgrößen und Textabstände auf 15 Seiten. Die alte Version bestand **150 von 196 Prüfungen**, die korrigierte **196 von 196**.
 
-- KI-Agenten und agentischen Workflows
-- Web-Anwendungen und Software Engineering
-- Schnittstellen zwischen KI-Systemen und bestehenden Anwendungen
-- Produktentwicklung und digitalen Geschäftsmodellen
+---
 
-## Kontakt
-
-Ich freue mich über Austausch zu Projekten, Praktika und Werkstudententätigkeiten im Umfeld von **KI, Automatisierung und Softwareentwicklung**.
+Ich freue mich über Projektideen, Praktika und Werkstudentenstellen im Bereich KI und Softwareentwicklung. Schreib mir gerne auf [LinkedIn](https://www.linkedin.com/in/jonas-lunkwitz/).
