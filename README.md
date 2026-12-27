@@ -1,4 +1,7 @@
-# Hi, ich bin Jonas
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Jonas480185/Jonas480185/main/assets/profil-mobil.svg">
+  <img src="https://raw.githubusercontent.com/Jonas480185/Jonas480185/main/assets/profil.svg" width="100%" alt="Jonas Lunkwitz · Wirtschaftsinformatik an der Universität Münster">
+</picture>
 
 Ich studiere **Wirtschaftsinformatik an der Universität Münster** und interessiere mich besonders für praktische Anwendungen von **KI, Automatisierung und Softwareentwicklung**.
 
