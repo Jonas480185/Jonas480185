@@ -1,19 +1,31 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Jonas480185/Jonas480185/main/assets/profil-mobil.svg">
-  <img src="https://raw.githubusercontent.com/Jonas480185/Jonas480185/main/assets/profil.svg" width="100%" alt="Jonas Lunkwitz · Information Systems student at the University of Münster">
-</picture>
+# Hi, ich bin Jonas
 
-I’m an Information Systems student interested in the economics of software development and how AI changes what small teams can build and maintain.
+Ich studiere **Wirtschaftsinformatik an der Universität Münster** und interessiere mich besonders für praktische Anwendungen von KI und Automatisierung.
 
-### Product design & agentic workflows
+Neben dem Studium arbeite ich an eigenen Projekten. Die Ideen dafür kommen meistens aus meinem Alltag.
 
-I use [Orca](https://orca.dev/) to coordinate **Claude Code** and **Codex** across prototyping, implementation and review. I define the requirements, compare working prototypes and test the core workflows myself.
+## Wie ich arbeite
 
-I turned my approach to **visual QA** into a reusable Claude Code skill. After one agent builds the interface, another reviews screenshots of the app in light and dark mode against the original design brief.
+Für die Programmierung nutze ich **Claude Code** und **Codex**. Ich entwerfe die Funktionen und Abläufe, vergleiche verschiedene Lösungsansätze und teste die Anwendungen selbst.
 
-### Selected work
+Im Studium vertiefe ich meine Grundlagen in Programmierung, Datenbanken und Software Engineering.
 
-- [Semester Cockpit](https://github.com/Jonas480185/semester-cockpit) · Study planning with [persistent context for AI tutors](https://github.com/Jonas480185/semester-cockpit#ki-agenten-und-fachchats) via MCP
-- [Menta](https://github.com/Jonas480185/menta) · A nutrition journal with [natural language input](https://github.com/Jonas480185/menta/blob/main/docs/entscheidungen/0005-texteingabe-ohne-llm.md) powered by a rule-based parser
+## Projekte
 
-[LinkedIn](https://www.linkedin.com/in/jonas-lunkwitz/)
+### [Semester Cockpit](https://github.com/Jonas480185/semester-cockpit)
+
+Mit Semester Cockpit organisiere ich meine Module, Klausuren und Lernzeiten. In meiner privaten Version können KI-Assistenten festhalten, bei welchen Aufgaben ich Hilfe gebraucht habe. So kann ich beim nächsten Mal an derselben Stelle weiterlernen.
+
+### [Menta](https://github.com/Jonas480185/menta)
+
+Ein Ernährungstagebuch für Mahlzeiten, Nährwerte und Gewicht. Ich kann Lebensmittel suchen, Barcodes scannen oder eine ganze Mahlzeit in einem Satz eintragen.
+
+## Interessen
+
+- KI-Assistenten und ihre Einbindung in bestehende Anwendungen
+- Automatisierung von Geschäftsprozessen
+- Produktentwicklung und digitale Geschäftsmodelle
+
+## Kontakt
+
+Du erreichst mich auf [LinkedIn](https://www.linkedin.com/in/jonas-lunkwitz/).
