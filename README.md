@@ -9,7 +9,7 @@ Neben dem Studium entwickle ich eigene Anwendungen. Dabei gehe ich häufig von P
 
 ## Wie ich arbeite
 
-Für meine Projekte nutze ich unter anderem **Claude Code** und **Codex** als Entwicklungswerkzeuge. Ich konzipiere Funktionen und Abläufe, treffe technische Entscheidungen gemeinsam mit Coding Agents, überprüfe die Implementierung und teste die Anwendungen im praktischen Einsatz.
+Ich setze meine Ideen mit **Claude Code** und **Codex** um. Neue Funktionen teste ich selbst im Alltag.
 
 Parallel dazu vertiefe ich im Studium meine Grundlagen in Programmierung, Datenbanken, Software Engineering und betriebswirtschaftlichen Prozessen.
 
