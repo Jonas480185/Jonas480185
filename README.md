@@ -5,17 +5,13 @@
 
 <p align="center">Ich studiere <strong>Wirtschaftsinformatik an der Universität Münster</strong> und arbeite neben dem Studium an eigenen Softwareprojekten.</p>
 
-## Eigene Projekte
-
 <p align="center">
-  <a href="https://github.com/Jonas480185/semester-cockpit"><img src="https://raw.githubusercontent.com/Jonas480185/semester-cockpit/main/docs/media/hero.png" width="59%" alt="Semester Cockpit mit dem Lernplan für heute auf dem Laptop"></a>
-  <a href="https://github.com/Jonas480185/menta"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jonas480185/menta/main/docs/media/hero-dark.webp"><img src="https://raw.githubusercontent.com/Jonas480185/menta/main/docs/media/hero-light.webp" width="39%" alt="Menta auf dem Smartphone mit Mahlzeit, Tagesbudget und Tagebuch"></picture></a>
+  <a href="https://github.com/Jonas480185/semester-cockpit">Semester Cockpit</a> · <a href="https://github.com/Jonas480185/menta">Menta</a> · <a href="https://github.com/Jonas480185/nightfall">NIGHTFALL</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Jonas480185/semester-cockpit">Semester Cockpit</a> &nbsp;·&nbsp; <a href="https://github.com/Jonas480185/menta">Menta</a>
+  <a href="https://github.com/Jonas480185/semester-cockpit"><img src="https://raw.githubusercontent.com/Jonas480185/semester-cockpit/main/docs/media/hero.png" width="60%" alt="Semester Cockpit mit dem Lernplan für heute auf dem Laptop"></a><a href="https://github.com/Jonas480185/menta"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jonas480185/menta/main/docs/media/hero-dark.webp"><img src="https://raw.githubusercontent.com/Jonas480185/menta/main/docs/media/hero-light.webp" width="40%" alt="Menta auf dem Smartphone mit Mahlzeit, Tagesbudget und Tagebuch"></picture></a><br>
+  <a href="https://github.com/Jonas480185/nightfall"><img src="assets/nightfall.png" width="100%" alt="NIGHTFALL · Gestalt mit Fuchsmaske vor einer brennenden Limousine in Briar Glen"></a>
 </p>
 
----
-
-Wenn du Fragen zu einem meiner Projekte hast oder dich über KI austauschen möchtest, schreib mir gerne auf [LinkedIn](https://www.linkedin.com/in/jonas-lunkwitz/).
+<p align="center"><a href="https://www.linkedin.com/in/jonas-lunkwitz/">LinkedIn</a></p>
