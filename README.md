@@ -3,7 +3,7 @@
   <img src="https://raw.githubusercontent.com/Jonas480185/Jonas480185/main/assets/profil.svg" width="100%" alt="Jonas Lunkwitz · Wirtschaftsinformatik an der Universität Münster">
 </picture>
 
-Ich studiere **Wirtschaftsinformatik an der Universität Münster**. Neben dem Studium arbeite ich mit **KI-Agenten** an eigenen Softwareprojekten.
+Ich studiere **Wirtschaftsinformatik an der Universität Münster**. Neben dem Studium arbeite ich an eigenen Softwareprojekten.
 
 Dabei geht es mir vor allem darum, meine Ideen mithilfe von KI technisch umzusetzen. Besonders spannend finde ich, wie sich KI in bestehende Anwendungen einbinden lässt und welche Aufgaben sie dort übernehmen kann.
 
