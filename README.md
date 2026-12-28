@@ -16,10 +16,6 @@
   <a href="https://github.com/Jonas480185/semester-cockpit">Semester Cockpit</a> &nbsp;·&nbsp; <a href="https://github.com/Jonas480185/menta">Menta</a>
 </p>
 
-## Wie ich mit KI arbeite
-
-Ich lege fest, wie die Anwendung aussehen und funktionieren soll. **Claude Code und Codex** übernehmen den Großteil der Programmierung und prüfen häufig auch den Code des jeweils anderen. Neue Funktionen teste ich selbst.
-
 ---
 
 Wenn du Fragen zu einem meiner Projekte hast oder dich über KI austauschen möchtest, schreib mir gerne auf [LinkedIn](https://www.linkedin.com/in/jonas-lunkwitz/).
