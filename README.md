@@ -10,8 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Jonas480185/semester-cockpit"><img src="https://raw.githubusercontent.com/Jonas480185/semester-cockpit/main/docs/media/hero.png" width="60%" alt="Semester Cockpit mit dem Lernplan für heute auf dem Laptop"></a><a href="https://github.com/Jonas480185/menta"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jonas480185/menta/main/docs/media/hero-dark.webp"><img src="https://raw.githubusercontent.com/Jonas480185/menta/main/docs/media/hero-light.webp" width="40%" alt="Menta auf dem Smartphone mit Mahlzeit, Tagesbudget und Tagebuch"></picture></a><br>
-  <a href="https://github.com/Jonas480185/nightfall"><img src="assets/nightfall.png" width="100%" alt="NIGHTFALL · Gestalt mit Fuchsmaske vor einer brennenden Limousine in Briar Glen"></a>
+  <a href="https://github.com/Jonas480185/semester-cockpit"><img src="https://raw.githubusercontent.com/Jonas480185/semester-cockpit/main/docs/media/hero.png" width="34.95%" alt="Semester Cockpit mit dem Lernplan für heute auf dem Laptop"></a><a href="https://github.com/Jonas480185/menta"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jonas480185/menta/main/docs/media/hero-dark.webp"><img src="https://raw.githubusercontent.com/Jonas480185/menta/main/docs/media/hero-light.webp" width="23.05%" alt="Menta auf dem Smartphone mit Mahlzeit, Tagesbudget und Tagebuch"></picture></a><a href="https://github.com/Jonas480185/nightfall"><img src="assets/nightfall.png" width="41.98%" alt="NIGHTFALL · Gestalt mit Fuchsmaske vor einer brennenden Limousine in Briar Glen"></a>
 </p>
 
 <p align="center"><a href="https://www.linkedin.com/in/jonas-lunkwitz/">LinkedIn</a></p>
