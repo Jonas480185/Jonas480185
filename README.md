@@ -3,16 +3,37 @@
   <img src="https://raw.githubusercontent.com/Jonas480185/Jonas480185/main/assets/profil.svg" width="100%" alt="Jonas Lunkwitz · Building software with AI">
 </picture>
 
-<p align="center">Ich studiere <strong>Wirtschaftsinformatik an der Universität Münster</strong> und arbeite neben dem Studium an eigenen Softwareprojekten.</p>
+**Information Systems student at the University of Münster** · [LinkedIn](https://www.linkedin.com/in/jonas-lunkwitz/)
 
-<p align="center">
-  <a href="https://github.com/Jonas480185/semester-cockpit">Semester Cockpit</a> · <a href="https://github.com/Jonas480185/menta">Menta</a> · <a href="https://github.com/Jonas480185/wend-Fitnessdaten">Wend</a> · <a href="https://github.com/Jonas480185/nightfall">NIGHTFALL</a>
-</p>
+### How I work
 
-<p align="center">
-  <a href="https://github.com/Jonas480185/semester-cockpit"><img src="https://raw.githubusercontent.com/Jonas480185/semester-cockpit/main/docs/media/hero.png" width="52.9%" alt="Semester Cockpit mit dem Lernplan für heute auf dem Laptop"></a><a href="https://github.com/Jonas480185/menta"><img src="https://raw.githubusercontent.com/Jonas480185/menta/main/docs/media/hero.webp" width="47.02%" alt="Menta auf dem Smartphone mit Mahlzeiten und Tagesbudget, dahinter der Tag als Reihe von Blöcken"></a>
-  <br>
-  <a href="https://github.com/Jonas480185/wend-Fitnessdaten"><img src="assets/wend.png" width="45.42%" alt="Wend auf Laptop und Smartphone mit der Frage: Läuft dein Plan?"></a><a href="https://github.com/Jonas480185/nightfall"><img src="assets/nightfall.png" width="54.52%" alt="NIGHTFALL · Gestalt mit Fuchsmaske vor einer brennenden Limousine in Briar Glen"></a>
-</p>
+I define what to build and how it should work, then use AI coding agents to explore different approaches and implement features. A second agent reviews the changes against the original requirements. I decide which suggestions to keep.
 
-<p align="center"><a href="https://www.linkedin.com/in/jonas-lunkwitz/">LinkedIn</a></p>
+- **At university** · I’m building a foundation in programming, data modeling and software engineering.
+- **Current focus** · AI-assisted software development, automation and product design.
+- **Learning through projects** · Weighing technical trade-offs, finding the root causes of bugs and refining features based on feedback.
+
+### Atlas · Global trade in 3D
+
+I built Atlas to trace shipping disruptions from port to factory. The simulation connects 209 ports and shows how a blocked route affects freight rates, delivery times and factory inventories.
+
+In one simulation, the Suez Canal closes for six days. Global deliveries hit their lowest point **13 days after it reopens**.
+
+**[Launch Atlas →](https://jonas480185.github.io/atlas/)** · [Source code](https://github.com/Jonas480185/atlas) · [Suez case study](https://github.com/Jonas480185/atlas/blob/main/docs/SUEZ.md)
+
+<details>
+<summary>How Atlas verifies delivery figures</summary>
+
+The first version of *Goods arriving* counted shipments as they left port. A ship could spend an extra week at sea and the chart would show no delay.
+
+Atlas now counts goods when they enter inventory at their destination. A [separate check](https://github.com/Jonas480185/atlas/blob/main/scripts/suez.ts) reconstructs arrivals from inventory changes, consumption and domestic deliveries across 360 simulated days.
+
+</details>
+
+### Other projects
+
+**[Semester Cockpit](https://github.com/Jonas480185/semester-cockpit)**  
+A study planner I use to organize coursework and track my progress. Through [MCP](https://github.com/Jonas480185/semester-cockpit/blob/main/docs/heute-und-fachchats.md), my AI tutors can read course materials, record feedback and pick up where we left off in a new chat.
+
+**[Menta](https://github.com/Jonas480185/menta)**  
+A nutrition tracker that accepts barcode scans and meal descriptions in German. I chose a [rule-based parser](https://github.com/Jonas480185/menta/blob/main/docs/entscheidungen/0005-texteingabe-ohne-llm.md) to extract foods and portions from text without sending meal data to an external AI service.
